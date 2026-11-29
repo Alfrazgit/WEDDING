@@ -154,6 +154,14 @@ main {
   margin: 0 auto;
 }
 
+.bismillah-arabic {
+  font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", "Traditional Arabic", serif;
+  font-size: clamp(1.6rem, 5vw, 2.65rem);
+  line-height: 2.2;
+  color: var(--accent-dark);
+  margin-bottom: 0.4rem;
+}
+
 .bismillah {
   font-family: "Marcellus", serif;
   font-size: clamp(1.6rem, 4vw, 2.4rem);
@@ -178,6 +186,13 @@ h2 {
   border: 1px solid #cba35280;
   border-radius: 32px 32px 16px 16px;
   box-shadow: inset 0 0 0 5px #213c32, inset 0 0 0 6px #cba35245, 0 12px 32px #07191317;
+}
+
+.invite-text.invite-text-urdu {
+  font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", "Urdu Typesetting", serif;
+  font-size: clamp(1.15rem, 3vw, 1.5rem);
+  line-height: 2.7;
+  margin-top: 1.25rem;
 }
 
 .detail-card {
