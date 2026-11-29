@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wedding Invitation</title>
+    <meta name="description" content="Wedding invitation website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600;700&family=Marcellus&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <button class="scroll-indicator" id="scrollIndicator" type="button" hidden>
+        <span>Go down</span>
+        <span class="arrow" aria-hidden="true">↓</span>
+    </button>
+
+    <main>
+        <!-- SECTION 1 -->
+        <section class="panel hero" id="home">
+            <div class="border-frame" aria-hidden="true"></div>
+            <div class="countdown" id="countdown" hidden>
+                <span>Until the Walima</span>
+                <time id="countdownValue"></time>
+            </div>
+            <div class="content">
+                <p class="eyebrow">With the blessings of Allah</p>
+                <h1 class="couple-names">
+                    Saadat <span>&</span> Noorain
+                </h1>
+                <div class="floral-divider" aria-hidden="true"></div>
+                <p class="subtitle">Request the honor of your presence on the joyous occasion of their Walima</p>
+            </div>
+        </section>
+
+        <!-- SECTION 2 -->
+        <section class="panel invite" id="invitation">
+            <div class="border-frame" aria-hidden="true"></div>
+            <div class="content narrow">
+                <p class="bismillah">Bismillahir Rahmanir Rahim</p>
+                <h2>Da‘wat Nama</h2>
+                <p class="invite-text">
+                    Janab-o-Janabaat, <br><br>
+                    <strong>Mrs. & Mr. Ishrat Ahmed</strong> aur <strong>Mr. & Mrs. B</strong>
+                    nihayat masarrat ke saath aap ko da‘wat dete hain ke aap
+                    hamare piyare bachon <strong>Saadat</strong> aur <strong>Noorain</strong>
+                    ki <strong>Walima ki pur-waqar taqreeb</strong> mein shirkat farma kar
+                    is khushi ko apni maujoodgi se dobala farmaein.
+                    <br><br>
+                    Aap ki tashreef aawari hamare liye sabab-e-musarrat hogi.
+                </p>
+            </div>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section class="panel venue" id="venue">
+            <div class="border-frame" aria-hidden="true"></div>
+            <div class="content narrow">
+                <h2>Venue Details</h2>
+
+                <div class="detail-card">
+                    <h3>Walima Reception</h3>
+                    <p><strong>Date:</strong> Monday, 28 December 2026</p>
+                    <p><strong>Time:</strong> <time id="walimaStart" datetime="2026-12-28T20:00:00+05:30">8:00 PM</time>
+                        onwards</p>
+                    <p><strong>Venue:</strong> United Palace</p>
+                    <p>50, Linton Street, Kolkata 700014, West Bengal</p>
+                    <p>Landmark: Near Vidyapith School</p>
+                </div>
+
+                <div class="detail-card">
+                    <h3>With Duas & Warm Regards</h3>
+                    <p>Mrs. & Mr. Ishrat Ahmed</p>
+                </div>
+
+                <a class="map-button" href="https://maps.app.goo.gl/A2SSTM3DL3mUeViQ9" target="_blank"
+                    rel="noopener noreferrer">
+                    View on Map
+                </a>
+                <div class="invitation-download">
+                    <a href="output/pdf/walima-invitation.pdf" download>Download invitation (PDF)</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
