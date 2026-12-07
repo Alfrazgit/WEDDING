@@ -200,6 +200,11 @@ h2 {
   font-family: "Cormorant Garamond", serif;
 }
 
+.detail-card .closing-heading {
+  font-size: 1.25rem;
+  white-space: nowrap;
+}
+
 .detail-card p {
   font-size: 1.35rem;
   line-height: 1.7;
