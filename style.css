@@ -110,14 +110,6 @@ main {
   box-shadow: 0 0 0 6px #243f34, 0 0 0 7px #cba35259, 0 20px 60px #0719131f;
 }
 
-.eyebrow {
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--muted);
-  font-size: 1.1rem;
-  margin-bottom: 20px;
-}
-
 .couple-names {
   font-family: "Great Vibes", "Segoe Script", "Apple Chancery", Georgia, serif;
   font-size: clamp(3rem, 9vw, 7.25rem);
@@ -145,13 +137,6 @@ main {
     radial-gradient(ellipse 9px 3px at calc(50% - 23px) 42%, #a7b598 90%, transparent),
     radial-gradient(ellipse 9px 3px at calc(50% + 23px) 58%, #a7b598 90%, transparent),
     linear-gradient(90deg, transparent, #cba352, transparent) center / 100% 1px no-repeat;
-}
-
-.subtitle {
-  font-size: clamp(1.3rem, 3.2vw, 2rem);
-  color: var(--text);
-  max-width: 700px;
-  margin: 0 auto;
 }
 
 .bismillah-arabic {
@@ -286,26 +271,6 @@ h2 {
   animation-delay: -4s;
 }
 
-.countdown {
-  position: absolute;
-  top: 32px;
-  right: 32px;
-  z-index: 3;
-  padding: 7px 13px;
-  border: 1px solid #edc77855;
-  border-radius: 12px;
-  background: #1b332bdf;
-  color: var(--accent-dark);
-  text-align: center;
-  font: 0.75rem/1.4 "Marcellus", serif;
-}
-
-.countdown time {
-  display: block;
-  font-size: 0.875rem;
-  font-variant-numeric: tabular-nums;
-}
-
 .invitation-download {
   margin-top: 14px;
 }
@@ -417,15 +382,6 @@ h2 {
     inset: 10px;
     border-radius: 18px;
   }
-
-  .countdown {
-    top: 22px;
-    right: 22px;
-  }
-}
-
-.hero {
-  padding-top: 104px;
 }
 
 @media (prefers-reduced-motion: reduce) {
