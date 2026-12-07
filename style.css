@@ -51,8 +51,11 @@ main {
   background-size: 100% 100%, 16px 16px;
 }
 
-.hero {
+.panel.hero {
   --panel-light: #284438;
+  min-height: 90vh;
+  min-height: 90svh;
+  padding: 65px 22px;
 }
 
 .invite {
@@ -103,7 +106,7 @@ main {
 
 .hero .content {
   width: min(790px, 100%);
-  padding: clamp(64px, 10vw, 130px) clamp(18px, 7vw, 90px) clamp(48px, 7vw, 86px);
+  padding: clamp(58px, 9vw, 117px) clamp(16px, 6.3vw, 81px) clamp(43px, 6.3vw, 77px);
   border: 1px solid #cba3529c;
   border-radius: 50% 50% 20px 20px / 32% 32% 20px 20px;
   background: radial-gradient(ellipse at 50% 30%, #243e33, #192f28e8);
@@ -115,7 +118,7 @@ main {
   font-size: clamp(3rem, 9vw, 7.25rem);
   line-height: 1.1;
   color: var(--accent-dark);
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   text-shadow: 0 2px 10px #07191380;
 }
 
@@ -127,7 +130,7 @@ main {
 .floral-divider {
   width: min(210px, 66%);
   height: 28px;
-  margin: 4px auto 18px;
+  margin: 3.6px auto 16px;
   background:
     radial-gradient(circle 3px at center, #f3d589 85%, transparent),
     radial-gradient(ellipse 7px 4px at calc(50% - 6px) 50%, #b78c45 90%, transparent),
@@ -363,6 +366,10 @@ h2 {
 @media (max-width: 768px) {
   .panel {
     padding: 62px 24px;
+  }
+
+  .panel.hero {
+    padding: 56px 22px;
   }
 
   .content {
