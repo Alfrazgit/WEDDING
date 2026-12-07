@@ -1,13 +1,19 @@
 const scrollIndicator = document.getElementById("scrollIndicator");
 const panels = [...document.querySelectorAll(".panel")];
+const downloadButton = document.querySelector(".invitation-download a");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-function nextPanel() {
-  return panels.find((panel) => panel.getBoundingClientRect().top > 16);
+function nextScrollTarget() {
+  const nextPanel = panels.find((panel) => panel.getBoundingClientRect().top > 16);
+  if (nextPanel) return nextPanel;
+
+  if (downloadButton && downloadButton.getBoundingClientRect().bottom > window.innerHeight) {
+    return downloadButton;
+  }
 }
 
 function updateScrollIndicator() {
-  scrollIndicator.hidden = !nextPanel();
+  scrollIndicator.hidden = !nextScrollTarget();
 }
 
 window.addEventListener("scroll", updateScrollIndicator, { passive: true });
@@ -15,7 +21,7 @@ window.addEventListener("resize", updateScrollIndicator);
 updateScrollIndicator();
 
 scrollIndicator.addEventListener("click", () => {
-  nextPanel()?.scrollIntoView({
+  nextScrollTarget()?.scrollIntoView({
     behavior: reducedMotion.matches ? "instant" : "smooth",
     block: "start",
   });
